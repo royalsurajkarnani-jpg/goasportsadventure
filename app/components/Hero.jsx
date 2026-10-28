@@ -14,7 +14,7 @@ const Hero = () => {
           className="w-full h-full object-cover"
         >
           {/* Replace with your video URL */}
-          <source src="/travel-bg-video.mp4" type="video/mp4" />
+          <source src="/travelbg.mp4" type="video/mp4" />
         </video>
         {/* Dark/Blue Overlay for Text Legibility */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-blue-900/20 to-black/40" />
