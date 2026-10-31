@@ -26,6 +26,7 @@ const ModuleCard = ({ module, index, stickyOffset }) => (
       <h3 className="text-3xl font-bold text-slate-900 mb-4">
         {module.title}
       </h3>
+      <p className='mb-5'>{module.des}</p>
 
       {/* 3. Badges */}
       <div className="flex flex-wrap gap-3 mb-8">

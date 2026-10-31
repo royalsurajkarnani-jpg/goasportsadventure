@@ -10,9 +10,9 @@ export default function TourPackage({ data }) {
 
   return (
 <div className="max-w-6xl mx-4 md:mx-auto bg-white p-6 md:p-10 rounded-2xl shadow-md border border-gray-300 mt-10">
-
+<h1 className="text-3xl font-poppins text-center mb-3">Grand Island Goa Package: Scuba Diving + 6 Water Sports + Dolphin Sightseeing</h1>
       {/* Title */}
-      <h2 className="text-3xl font-poppins text-center">{data.title}</h2>
+      <h2 className="text-md font-poppins text-center">{data.title}</h2>
 
       {/* Price */}
       <div className="text-center mt-4">

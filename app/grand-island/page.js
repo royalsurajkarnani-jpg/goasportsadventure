@@ -57,6 +57,7 @@ const myData = [
     id: 1,
     tag:"The Ocean Journey Begins ",
     title: "Scenic Speed Boat Journey to Grand Island",
+    des:"Your Grand Island tour package starts with a 65+ km speed boat ride, with dolphin spotting on the way",
     videos: 7,
     time: "32 mins",
     stats:[{icon:"🚤",label:"65+ KM Sea Ride"},{icon:"⏰",label:" 8:30 AM Departure"}],
@@ -176,12 +177,12 @@ const serviceFeatures = [
   ];
 
 const grandIslandGoldPackage = {
-  title: "Grand Island Gold + Premium Package",
+  title: "Grand Island Goa Package",
   price: 2700,
   rating: 4.9,
   reviews: 740,
   description:
-    "Premium Grand Island adventure including scuba diving, parasailing, thrilling water sports, buffet meals and dolphin spotting during a scenic Arabian Sea trip.",
+    "A complete Goa water sports package with scuba diving, parasailing, jet ski, buffet meals and dolphin spotting on a scenic Arabian Sea trip.",
 
   sections: [
     {
@@ -272,7 +273,41 @@ const grandIslandGoldPackage = {
     answer:
       "Yes. The dive is conducted under the supervision of certified instructors and safety gear such as wetsuits and life jackets are provided.",
   },
+
+ {
+    id: 6,
+    question: "What is the price of the Grand Island Goa package?",
+    answer:
+      "The package is ₹2700 per person. It includes scuba diving, water sports, breakfast, buffet lunch, GoPro photos and videos, and free pickup and drop.",
+  },
+
+   {
+    id: 7,
+    question: "How do I book scuba diving in Goa?",
+    answer:
+      "Message us on WhatsApp or call. Share your date and number of people. We will confirm your booking.",
+  },
+
+   {
+    id: 8,
+    question: "Can I book Grand Island on the same day?",
+    answer:
+      "Yes. Please be ready by 6-7 AM.",
+  },
+
+
+
+
+
+
+
+
+
+
 ];
+
+
+
 
 const page = () => {
 
@@ -324,12 +359,139 @@ const page = () => {
     <StatsSection/>
     <StackedModules
         title="What’s Included in Your"
-        highlightText="Grand Island Adventure?"
+        highlightText="Your Grand Island Goa Package?"
         items={myData}
         xAxisLabel="Expertise"
         yAxisLabel="Effort"
         src="/grand.png"
       />
+
+<section style={{ maxWidth: "1000px", margin: "0 auto", padding: "40px 20px" }}>
+  <h3
+    style={{
+      textAlign: "center",
+      fontSize: "28px",
+      fontWeight: 700,
+      marginBottom: "16px",
+    }}
+  >
+    Scuba Diving Booking in Goa: Easy and Fast
+  </h3>
+
+  <p
+    style={{
+      textAlign: "center",
+      fontSize: "17px",
+      lineHeight: 1.7,
+      color: "#444",
+      maxWidth: "800px",
+      margin: "0 auto 28px",
+    }}
+  >
+    Scuba diving in Goa is the main part of our Grand Island trip. Certified
+    instructors stay with you in the water. Book in three steps:
+  </p>
+
+  <div
+    style={{
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+      gap: "20px",
+      marginBottom: "28px",
+    }}
+  >
+    {[
+      "Message us on WhatsApp or call.",
+      "Tell us your date and number of people.",
+      "Get your Scuba Diving booking confirmed with pickup details.",
+    ].map((step, index) => (
+      <div
+        key={index}
+        style={{
+          background: "#f7f9fc",
+          borderRadius: "12px",
+          padding: "24px 20px",
+          boxShadow: "0 2px 10px rgba(0,0,0,0.06)",
+          textAlign: "center",
+        }}
+      >
+        <div
+          style={{
+            width: "44px",
+            height: "44px",
+            borderRadius: "50%",
+            background: "#007aff",
+            color: "#fff",
+            fontWeight: 700,
+            fontSize: "18px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            margin: "0 auto 14px",
+          }}
+        >
+          {index + 1}
+        </div>
+        <p style={{ margin: 0, fontSize: "16px", lineHeight: 1.6, color: "#333" }}>
+          {step}
+        </p>
+      </div>
+    ))}
+  </div>
+
+  <div
+    style={{
+      background: "#e8f2ff",
+      borderLeft: "4px solid #007aff",
+      borderRadius: "8px",
+      padding: "16px 20px",
+      textAlign: "center",
+      fontSize: "16px",
+      color: "#222",
+    }}
+  >
+    <strong>Same-day booking is accepted.</strong> Please be ready by 6-7 AM.
+  </div>
+</section>
+
+
+
+
+<section style={{ maxWidth: "1000px", margin: "0 auto", padding: "40px 20px" }}>
+  <h3
+    style={{
+      textAlign: "center",
+      fontSize: "28px",
+      fontWeight: 700,
+      marginBottom: "16px",
+    }}
+  >
+    Goa Water Sports Package With Scuba Diving
+  </h3>
+
+  <p
+    style={{
+      textAlign: "center",
+      fontSize: "17px",
+      lineHeight: 1.7,
+      color: "#444",
+      maxWidth: "800px",
+      margin: "0 auto",
+    }}
+  >
+    One booking gives you scuba diving, parasailing, jet ski, banana ride,
+    bumper ride and a speed boat trip. You pay one price. You do not need to
+    book each activity on its own.
+  </p>
+</section>
+
+
+
+
+
+
+
+
     <HorizontalScrollTarget targets={targets} header="Who Should Book This Grand Island Combo?"/>
    <FAQSection
     title="General Questions"
