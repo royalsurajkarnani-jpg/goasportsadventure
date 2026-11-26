@@ -140,27 +140,27 @@ export default function Navbar() {
         </div>
       </div>
 
-      <Link href="/About" className="block font-medium"
+      <Link href="/about" className="block font-medium"
         onClick={()=>setMobileOpen(false)}>
         About
       </Link>
 
-      <Link href="/Contact" className="block font-medium"
+      <Link href="/contact" className="block font-medium"
         onClick={()=>setMobileOpen(false)}>
         Contact
       </Link>
 
-      <Link href="/Privacy" className="block font-medium"
+      <Link href="/privacy" className="block font-medium"
         onClick={()=>setMobileOpen(false)}>
         Privacy Policy
       </Link>
 
-      <Link href="/Refund" className="block font-medium"
+      <Link href="/refund" className="block font-medium"
         onClick={()=>setMobileOpen(false)}>
         Refund Policy
       </Link>
 
-      <Link href="/Terms" className="block font-medium"
+      <Link href="/terms" className="block font-medium"
         onClick={()=>setMobileOpen(false)}>
         Terms & Conditions
       </Link>
