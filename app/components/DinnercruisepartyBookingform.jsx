@@ -8,7 +8,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 
 const ACCESS_KEY = "d350d79e-c6b0-4be6-88eb-33aede4e8576";
-const WHATSAPP_NUMBER = "+917678464517"; // 👈 apna number daalo, country code ke saath, bina + ke
+const WHATSAPP_NUMBER = "+917678464517"; 
 
 export default function DinnercruisepartyBookingform() {
   const router = useRouter();
@@ -61,7 +61,7 @@ export default function DinnercruisepartyBookingform() {
         if (waWindow) waWindow.location.href = waUrl;
         else sessionStorage.setItem("waUrl", waUrl); // fallback: thank-you page par button dikhega
 
-        router.push("/thanks-grand-island");
+        router.push("/thanks-dinner-cruise");
       } else {
         if (waWindow) waWindow.close();
         setError(data.message || "Something went wrong. Please try again.");
