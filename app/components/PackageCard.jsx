@@ -52,7 +52,7 @@ export default function TourPackage({ data }) {
           onClick={() => setExpanded(!expanded)}
           className="text-[#2085b5] font-semibold hover:underline cursor-pointer"
         >
-          {expanded ? "View Less" : "View Full Package Details"}
+          {expanded ? "View Less" : "View Full Dinner Cruise Package Details"}
         </button>
       </div>
     </div>

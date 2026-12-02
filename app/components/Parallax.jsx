@@ -9,8 +9,8 @@ export default function ParallaxService() {
       <div
         className="
         relative h-[500px] md:h-[650px] w-full
-        bg-[url('/mobile-parallax.png')]
-        md:bg-[url('/desktop-parallax.png')]
+        bg-[url('/mobile-parallax-2.png')]
+        md:bg-[url('/desktop-parallax.webp')]
         bg-center bg-cover bg-no-repeat
         md:bg-fixed
         flex items-center text-center
