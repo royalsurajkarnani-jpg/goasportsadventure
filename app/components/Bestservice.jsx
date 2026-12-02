@@ -43,7 +43,7 @@ export default function ServiceSection({
         </motion.p>
 
         {/* Features Grid - 3 Columns */}
-        <div className="grid md:grid-cols-3 gap-8 text-left">
+        <div className="grid md:grid-cols-4 gap-7 text-left">
           {features?.map((item, i) => (
             <motion.div
               key={i}

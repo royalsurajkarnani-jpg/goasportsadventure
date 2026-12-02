@@ -88,7 +88,21 @@ export default function Navbar() {
             <Link href="/terms" className="font-medium text-gray-700 hover:text-[#2085b5]">
               Terms & Conditions
             </Link>
-
+            <a
+  href="tel:+917678464517"
+  className="hidden md:inline-flex items-center gap-2 rounded-full bg-[#2085b5] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition hover:bg-[#186a91] hover:shadow-lg"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    className="h-4 w-4"
+    aria-hidden="true"
+  >
+    <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z" />
+  </svg>
+   917678464517
+</a>
           </div>
 
           {/* Mobile Menu Button */}
