@@ -7,7 +7,7 @@ export const metadata = {
 };
 
 // Apna WhatsApp number yaha daalo (country code ke saath, bina + ya space ke)
-const WHATSAPP_NUMBER = "+91 76784 64517";
+const WHATSAPP_NUMBER = "917678464517";
 
 export default function ThanksGrandIsland() {
   const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(

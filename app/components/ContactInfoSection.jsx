@@ -21,7 +21,7 @@ const contactItems = [
   {
     title: "PHONE",
     subtitle: "FOR MOBILE FANS",
-    content: <>Call Us On: 7678464517</>,
+    content: <>Call Us On: +91 76784 64517</>,
     action: "CALL US",
     icon: <PhoneCall className="h-10 w-10 text-yellow-600" />,
     url:"tel:+917678464517",
