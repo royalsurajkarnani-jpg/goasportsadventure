@@ -10,10 +10,10 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 
 const offerBanners = [
-  { id: 1, src: "/discount1.png", alt: "Himachal Pradesh Offer",slug:"/Grand-Island" },
-  { id: 2, src: "/discount2.png", alt: "Maldives Offer",slug:"/Adventure-Water-Sports" },
-  { id: 3, src: "/discount3.png", alt: "Bali Offer",slug:"/Dudhsagar" },
-  { id: 4, src: "/discount4.png", alt: "Maldives Offer",slug:"/Dinner-Cruise-Party" },
+  { id: 1, src: "/discount1.png", alt: "Himachal Pradesh Offer",slug:"/grand-island" },
+  { id: 2, src: "/discount2.png", alt: "Maldives Offer",slug:"adventure-water-sports" },
+  { id: 3, src: "/discount3.png", alt: "Bali Offer",slug:"/dudhsagar" },
+  { id: 4, src: "/discount4.png", alt: "Maldives Offer",slug:"/dinner-cruise-party" },
 ];
 
 export default function DiscountSection() {

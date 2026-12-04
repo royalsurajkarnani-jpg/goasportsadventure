@@ -86,7 +86,7 @@ const packages = [
     id: "goa-1",
 
     title: "SCUBA DIVING AT ANDAMAN ISLAND",
-slug:"/",
+slug:"/adventure-water-sports",
     location: "North Bay Island, Andaman",
 
     duration: "Full Day",
@@ -110,7 +110,7 @@ slug:"/",
     id: "goa-2",
 
     title: "SCUBA DIVING AT ROCK ISLAND",
-slug:"/",
+slug:"/adventure-water-sports",
     location: "Rock Island",
 
     duration: "Gold Package",
