@@ -33,6 +33,10 @@ export const metadata = {
   description:
     "Book Grand Island scuba diving, thrilling water sports, Dudhsagar waterfall tours and dinner cruises with Goa Sports Adventure. Explore packages and book today.",
 
+  verification: {
+    google: "1FGe3NRDRZTU5BwsPv0FDTTXhAVVdgmeBATjaxPSMas",
+  },
+
   openGraph: {
     title: "Goa Sports Adventure | Scuba Diving & Water Sports",
     description:
@@ -59,6 +63,7 @@ export const metadata = {
     images: ["/logo.png"],
   },
 };
+
 
 export default function RootLayout({ children }) {
   return (

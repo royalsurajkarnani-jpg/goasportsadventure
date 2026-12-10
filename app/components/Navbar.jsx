@@ -79,15 +79,20 @@ export default function Navbar() {
             <Link href="/contact" className="font-medium text-gray-700 hover:text-[#2085b5]">
               Contact
             </Link>
+
+<Link href="/blog" className="font-medium text-gray-700 hover:text-[#2085b5]">
+              Blog
+            </Link>
+
             <Link href="/privacy" className="font-medium text-gray-700 hover:text-[#2085b5]">
               Privacy Policy
             </Link>
             <Link href="/refund" className="font-medium text-gray-700 hover:text-[#2085b5]">
               Refund Policy
             </Link>
-            <Link href="/terms" className="font-medium text-gray-700 hover:text-[#2085b5]">
+            {/* <Link href="/terms" className="font-medium text-gray-700 hover:text-[#2085b5]">
               Terms & Conditions
-            </Link>
+            </Link> */}
             <a
   href="tel:+917678464517"
   className="hidden md:inline-flex items-center gap-2 rounded-full bg-[#2085b5] px-5 py-2.5 text-md font-semibold text-white shadow-md transition hover:bg-[#186a91] hover:shadow-lg"
@@ -163,6 +168,13 @@ export default function Navbar() {
         onClick={()=>setMobileOpen(false)}>
         Contact
       </Link>
+
+
+<Link href="/blog/" className="block font-medium"
+        onClick={()=>setMobileOpen(false)}>
+        Blog
+      </Link>
+
 
       <Link href="/privacy" className="block font-medium"
         onClick={()=>setMobileOpen(false)}>
