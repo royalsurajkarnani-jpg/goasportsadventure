@@ -1,6 +1,6 @@
 export const blogPosts = [
   {
-    slug: "grand-island-scuba-diving-goa",
+    slug: "grand-island-scuba-diving-package-from-goa",
     title: "Grand Island Scuba Diving Package from Goa: Price, Inclusions and Boat Ride Details",
     metaTitle: "Grand Island Scuba Diving from Goa: Price, Inclusions, Boat Ride",
     metaDescription:
@@ -14,7 +14,7 @@ export const blogPosts = [
     content: [
       {
         type: "p",
-        text: "Imagine you wake up in Calangute, where a van picks you up from your hotel and an hour later you are bouncing across the Arabian Sea in a small boat, watching dolphins and fish swimming under the water. All of this sounds like a dream but you can experience all of this in real life with [Grand Island scuba diving Goa](/). Many people think it will be expensive or hard to book but it's all just a myth. Booking this is very easy and affordable. In this guide we will cover the price, different packages, boat rides and what to get on the day, so you can book without surprises.",
+        text: "Imagine you wake up in Calangute, where a van picks you up from your hotel and an hour later you are bouncing across the Arabian Sea in a small boat, watching dolphins and fish swimming under the water. All of this sounds like a dream but you can experience all of this in real life with Grand Island scuba diving Goa. Many people think it will be expensive or hard to book but it's all just a myth. Booking this is very easy and affordable. In this guide we will cover the price, different packages, boat rides and what to get on the day, so you can book without surprises.",
       },
 
       { type: "h2", text: "What Makes Grand Island Special?" },
@@ -60,7 +60,7 @@ export const blogPosts = [
       { type: "h2", text: "What's Included" },
       {
         type: "p",
-        text: "It is very important to know what you will get and not get in your package to save yourself from any disappointment. Most [Goa water sports packages](/goa-water-sports-packages) include the boat ride, a certified instructor, basic training and safety tools. Many packages also offer lunch, soft drinks and a water bottle and some also give you a GoPro video of your dive. Pickup from the hotel is also included and some operators provide extra fun. However personal expenses and tips are usually not included in most cases. Always make sure to ask whether photos and videos are included or not.",
+        text: "It is very important to know what you will get and not get in your package to save yourself from any disappointment. Most [Goa water sports packages](/adventure-water-sports) include the boat ride, a certified instructor, basic training and safety tools. Many packages also offer lunch, soft drinks and a water bottle and some also give you a GoPro video of your dive. Pickup from the hotel is also included and some operators provide extra fun. However personal expenses and tips are usually not included in most cases. Always make sure to ask whether photos and videos are included or not.",
       },
 
       { type: "h2", text: "Is It Safe? Who Can Do It?" },
@@ -90,7 +90,7 @@ export const blogPosts = [
       { type: "h2", text: "Example" },
       {
         type: "callout",
-        text: "Aditya and his three friends from Jaipur were on a four day Goa trip. They had not planned anything for the trip but on day two a friend suggested Grand Island scuba diving Goa. They booked a morning package with hotel pickup and asked what was included. Their instructor told them that they would also get lunch and a GoPro video in their package. They enjoyed their ride and after their training, they dived with an instructor. Aditya says it was the best part of their trip.",
+        text: "Aditya and his three friends from Jaipur were on a four day Goa trip. They had not planned anything for the trip but on day two a friend suggested [Grand Island scuba diving Goa](/). They booked a morning package with hotel pickup and asked what was included. Their instructor told them that they would also get lunch and a GoPro video in their package. They enjoyed their ride and after their training, they dived with an instructor. Aditya says it was the best part of their trip.",
       },
 
       { type: "h2", text: "Final Thought" },
